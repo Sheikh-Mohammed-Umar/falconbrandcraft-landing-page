@@ -1,5 +1,5 @@
 # falconbrandcraft-landing-page
-This is the piece for the falcon brandcraft landing page.
+This is the piece for the Falcon Brandcraft landing page.
 
 # React + Vite
 
