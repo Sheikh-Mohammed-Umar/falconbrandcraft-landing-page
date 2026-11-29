@@ -1,0 +1,54 @@
+.contact {
+  position: relative;
+  overflow: hidden;
+}
+
+.contact__copy {
+  position: relative;
+  z-index: 1;
+}
+
+.contact h2 {
+  max-width: 11ch;
+  font-size: clamp(3.4rem, 9.5vw, 8.5rem);
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+.contact .lead {
+  margin-top: 1.75rem;
+  max-width: 28rem;
+}
+
+.contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin-top: 2.25rem;
+}
+
+.contact__url {
+  text-decoration-color: var(--ink);
+}
+
+.contact__mark {
+  position: absolute;
+  right: -2%;
+  bottom: -3%;
+  width: clamp(14rem, 36vw, 32rem);
+  height: auto;
+}
+
+@media (max-width: 40rem) {
+  /* Give the mark its own room below the copy so it never sits under the link. */
+  .contact {
+    padding-bottom: calc(var(--section-pad) + 8rem);
+  }
+
+  .contact__mark {
+    width: 14rem;
+    right: -1.5rem;
+    bottom: -0.5rem;
+  }
+}

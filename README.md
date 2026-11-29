@@ -1,20 +1,56 @@
-# falconbrandcraft-landing-page
-This is the piece for the Falcon Brandcraft landing page.
+# FALCON Brandcraft
 
-Version: 1.0.1
-# React + Vite
+A responsive, single-page portfolio and studio landing page for FALCON Brandcraft, an independent creative studio. It introduces the studio, showcases selected branding, packaging and illustration projects, explains its design approach, and invites prospective clients to get in touch.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The site is built with React and Vite. It is static: it has no backend, routing, or external data service.
 
-Currently, two official plugins are available:
+## Requirements
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Node.js (current LTS recommended)
+- npm (included with Node.js)
 
-## React Compiler
+## Run locally
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Open a terminal in this project directory.
+2. Install the dependencies:
 
-## Expanding the ESLint configuration
+   ```sh
+   npm install
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3. Start the development server:
+
+   ```sh
+   npm run dev
+   ```
+
+4. Open the local URL printed by Vite in your browser. The development server supports hot reloading as you edit files.
+
+## Available commands
+
+```sh
+npm run dev      # Start the local development server
+npm run build    # Create an optimized production build in dist/
+npm run preview  # Preview the production build locally
+npm run lint     # Check the project with ESLint
+```
+
+To check a production build locally, run `npm run build` first, then `npm run preview`.
+
+## Project structure
+
+- `src/content.js` — site text, navigation, services, portfolio entries, and other page content.
+- `src/components/` — React components and styles for the page sections.
+- `src/assets/` — images used by the site, including portfolio work.
+- `public/` — public static files such as the favicon and logo assets.
+- `scripts/extract_brand_assets.py` — script for regenerating image and logo assets from the supplied brand profile PDF.
+
+To update page copy, start with `src/content.js`. To regenerate assets, run:
+
+```sh
+python scripts/extract_brand_assets.py path\to\brand-profile.pdf
+```
+
+The asset extraction script requires Python and its dependencies (Poppler, Pillow, NumPy, and OpenCV). The existing assets are already included, so Python is not needed to install or run the site.
+
+For project decisions, status, and follow-up work, see [PROJECT_STATUS.md](./PROJECT_STATUS.md).
