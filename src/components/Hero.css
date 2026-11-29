@@ -1,0 +1,158 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  min-height: max(40rem, 50vw);
+  padding-top: 8rem;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  padding-bottom: 3.25rem;
+}
+
+/* The one bold gesture: the headline's two halves differ in weight, as the
+   sentence does: the negation recedes, the claim lands. */
+.hero__title {
+  max-width: 54vw;
+  font-size: clamp(3.1rem, 6.3vw, 6.5rem);
+  font-weight: 700;
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+}
+
+.hero__line {
+  display: block;
+}
+
+.hero__line--soft {
+  font-weight: 500;
+  color: var(--soft);
+}
+
+.hero__lead {
+  margin-top: 1.75rem;
+  color: var(--soft);
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem 2rem;
+  margin-top: 2.25rem;
+}
+
+.hero__motto {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: clamp(3rem, 7vw, 5.5rem);
+  font-size: 0.95rem;
+  color: var(--soft);
+}
+
+.hero__rule {
+  width: 5.5rem;
+  height: 6px;
+  background: var(--sky);
+}
+
+/* Stage: sky column + falcon cutout, mirrored so the bird faces the headline. */
+.hero__stage {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(54vw, 64rem);
+  pointer-events: none;
+}
+
+.hero__band {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 19%;
+  width: 45%;
+  background: var(--sky);
+  transform-origin: bottom;
+}
+
+.hero__falcon {
+  position: absolute;
+  right: 0;
+  bottom: -1.5%;
+  width: 100%;
+}
+
+.hero__falcon img {
+  width: 100%;
+  height: auto;
+  transform: scaleX(-1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero__band {
+    animation: band-rise 0.9s cubic-bezier(0.16, 0.84, 0.24, 1) both;
+  }
+
+  .hero__falcon {
+    animation: falcon-in 1s cubic-bezier(0.16, 0.84, 0.24, 1) 0.45s both;
+  }
+}
+
+@keyframes band-rise {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes falcon-in {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 56rem) {
+  .hero {
+    display: block;
+    min-height: 0;
+    padding-top: 7.5rem;
+  }
+
+  .hero__content {
+    padding-bottom: 0;
+  }
+
+  .hero__title {
+    max-width: none;
+    font-size: clamp(3.25rem, 15vw, 5.5rem);
+  }
+
+  .hero__stage {
+    position: relative;
+    width: 100%;
+    height: min(92vw, 34rem);
+    margin-top: 2.5rem;
+  }
+
+  .hero__band {
+    left: 24%;
+    width: 46%;
+  }
+
+  .hero__falcon {
+    right: 0;
+    width: min(100%, 32rem);
+  }
+}

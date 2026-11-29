@@ -1,0 +1,81 @@
+.services__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2.5rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.services__intro {
+  position: sticky;
+  top: 2.5rem;
+}
+
+.services__intro .lead {
+  margin-top: 1.75rem;
+  color: var(--soft);
+}
+
+.services__list {
+  border-bottom: 1px solid var(--line);
+}
+
+.service {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 0.5rem 2rem;
+  align-items: baseline;
+  padding: 1.75rem 0 1.75rem 0;
+  border-top: 1px solid var(--line);
+}
+
+/* A sky bar grows in on hover: it answers the pointer, nothing moves on its own. */
+.service::before {
+  content: '';
+  position: absolute;
+  top: -1px;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  background: var(--sky);
+  transition: width 0.25s ease;
+}
+
+.service:hover::before {
+  width: 5px;
+}
+
+.service h3 {
+  transition: transform 0.25s ease;
+}
+
+.service:hover h3 {
+  transform: translateX(1rem);
+}
+
+.service p {
+  color: var(--soft);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  transition: transform 0.25s ease;
+}
+
+.service:hover p {
+  transform: translateX(1rem);
+}
+
+@media (max-width: 56rem) {
+  .services__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .services__intro {
+    position: static;
+  }
+}
+
+@media (max-width: 36rem) {
+  .service {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

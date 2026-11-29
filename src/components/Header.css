@@ -1,0 +1,54 @@
+.site-header {
+  position: absolute;
+  inset: 0 0 auto 0;
+  z-index: 10;
+  padding-block: 1.5rem;
+  color: var(--paper);
+}
+
+.site-header__bar {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.site-header__logo {
+  display: block;
+  flex: none;
+}
+
+.site-header__logo svg {
+  height: 2.25rem;
+  width: auto;
+}
+
+.site-header__nav ul {
+  display: flex;
+  gap: clamp(1.25rem, 2.6vw, 2.25rem);
+}
+
+.site-header__nav a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.site-header__nav a:hover {
+  text-decoration-color: var(--sky);
+}
+
+.site-header__cta {
+  margin-left: auto;
+  padding: 0.65rem 1.3rem;
+  font-size: 0.875rem;
+}
+
+@media (max-width: 56rem) {
+  .site-header__nav {
+    display: none;
+  }
+}
