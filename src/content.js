@@ -4,7 +4,6 @@
 // them). See PROJECT_STATUS.md.
 
 import furaya from './assets/work/furaya.webp'
-import usmani from './assets/work/usmani.webp'
 import shayan from './assets/work/shayan.webp'
 import smallBags from './assets/work/small-bags.webp'
 import packagingSet from './assets/work/packaging-set.webp'
@@ -12,13 +11,32 @@ import portraits from './assets/work/portraits.webp'
 
 export const SITE = {
   name: 'FALCON Brandcraft',
-  url: 'https://www.falconbrandcraft.com',
-  urlLabel: 'www.falconbrandcraft.com',
-  // TODO: swap for a mailto: or WhatsApp link once the studio confirms a contact channel.
-  contactHref: 'https://www.falconbrandcraft.com',
+  domain: 'falconbrandcraft.com',
+  url: 'https://falconbrandcraft.com',
+  urlLabel: 'falconbrandcraft.com',
+  email: 'admin@falconbrandcraft.com',
+  contactHref: 'mailto:admin@falconbrandcraft.com',
   motto: 'Fast. Fearless. Focused.',
   statement: 'Independent creative studio shaping distinctive brands with clarity, craft and purpose.',
 }
+
+// Social channels shown in the Contact section.
+// TODO: confirm the exact profile URLs and the WhatsApp number with the studio.
+// The handles below are assumed from the domain name; WhatsApp needs the number
+// in international format with digits only (for example '919876543210').
+const WHATSAPP_NUMBER = ''
+
+export const SOCIALS = [
+  { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/falconbrandcraft' },
+  { id: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/falconbrandcraft' },
+  { id: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/falconbrandcraft' },
+  {
+    id: 'whatsapp',
+    label: 'WhatsApp',
+    href: WHATSAPP_NUMBER ? `https://wa.me/${WHATSAPP_NUMBER}` : 'https://wa.me/',
+  },
+  { id: 'mail', label: 'Email', href: SITE.contactHref },
+]
 
 export const NAV = [
   { label: 'Services', href: '#services' },
@@ -77,13 +95,6 @@ export const WORK = {
       src: furaya,
       wide: true,
       alt: 'Furaya identity: Arabic and Latin logotype, perfume bottles, a paper bag and the navy and gold colour palette.',
-    },
-    {
-      id: 'usmani',
-      title: 'Usmani Institute',
-      kind: 'Brand identity',
-      src: usmani,
-      alt: 'Usmani Institute identity: logo variations, a notebook and pen, a pink colour palette and brand essence notes.',
     },
     {
       id: 'shayan',
@@ -155,4 +166,5 @@ export const CONTACT = {
   title: 'Let’s create something meaningful.',
   text: 'Have a brand to build, refine or reimagine? Let’s start a thoughtful conversation.',
   cta: 'Start a conversation',
+  socialsLead: 'Or find us on',
 }
