@@ -1,6 +1,6 @@
 # FALCON Brandcraft landing page: project status
 
-Last updated: 2026-11-29. If a session is lost, start here.
+Last updated: 2026-11-29 (intro video + socials added). If a session is lost, start here.
 
 ## Snapshot
 Static one-page site, React 19 + Vite. No routing, no state, no network calls.
@@ -46,9 +46,13 @@ npm run lint
 - [x] Asset extraction script
 - [x] axe-core: 0 violations (desktop + mobile); text contrast meets WCAG AA; reduced motion verified
 - [x] Lint and build pass (~1.1 MB output)
+- [x] Intro video (`public/intro.mp4`, `components/Intro.jsx`): plays at load, then the site is revealed bottom-to-top. Skip button, 12 s safety timeout, autoplay-refused fallback, skipped under reduced motion.
+- [x] Domain set to falconbrandcraft.com (`SITE` in content.js, canonical + og:url in index.html)
+- [x] "Start a conversation" is `mailto:admin@falconbrandcraft.com`
+- [x] Contact socials (LinkedIn, Instagram, Facebook, WhatsApp, email) in `SOCIALS` in content.js
 
 ## Open questions (need the studio's answer)
-1. Real contact channel (email or WhatsApp). `SITE.contactHref` in `content.js` is a placeholder pointing at the website.
+1. Confirm social URLs in `SOCIALS` (content.js): LinkedIn/Instagram/Facebook handles are assumed as `falconbrandcraft`; WhatsApp needs the number in `WHATSAPP_NUMBER`.
 2. Drafted copy to review: descriptions for Vector illustration, Packaging & print, Social media, Book cover & magazine (the PDF only names them).
 3. Permission to show the six client projects publicly (tiles are renders of deck pages).
 4. Official vector logo files (current logo is traced from a raster image).

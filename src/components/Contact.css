@@ -32,6 +32,12 @@
   text-decoration-color: var(--ink);
 }
 
+.contact__social-lead {
+  margin-bottom: 0.9rem;
+  margin-top: 2.75rem;
+  font-weight: 500;
+}
+
 .contact__mark {
   position: absolute;
   right: -2%;

@@ -1,4 +1,5 @@
 import Logo from './Logo'
+import SocialLinks from './SocialLinks'
 import { CONTACT, SITE } from '../content'
 import './Contact.css'
 
@@ -18,6 +19,8 @@ export default function Contact() {
               {SITE.urlLabel}
             </a>
           </div>
+          <p className="contact__social-lead">{CONTACT.socialsLead}</p>
+          <SocialLinks label="FALCON Brandcraft on social media and email" />
         </div>
       </div>
     </section>
