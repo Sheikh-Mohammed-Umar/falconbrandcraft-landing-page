@@ -10,7 +10,7 @@ import Contact from './components/Contact'
 import Footer from './components/Footer'
 
 // Static one-page site: no routing, no data fetching. The only state is the
-// intro video's phase: playing -> revealing (bottom-to-top wipe) -> done.
+// intro overlay phase: playing -> revealing (bottom-to-top wipe) -> done.
 const prefersReducedMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
 

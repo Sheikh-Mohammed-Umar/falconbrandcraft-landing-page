@@ -12,7 +12,12 @@ export default function Contact() {
           <h2 id="contact-title">{CONTACT.title}</h2>
           <p className="lead">{CONTACT.text}</p>
           <div className="contact__actions">
-            <a className="btn btn--ink" href={SITE.contactHref}>
+            <a
+              className="btn btn--ink"
+              href={SITE.contactHref}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               {CONTACT.cta}
             </a>
             <a className="text-link contact__url" href={SITE.url}>
