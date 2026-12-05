@@ -14,17 +14,14 @@ export const SITE = {
   domain: 'falconbrandcraft.com',
   url: 'https://falconbrandcraft.com',
   urlLabel: 'falconbrandcraft.com',
-  email: 'admin@falconbrandcraft.com',
-  contactHref: 'mailto:admin@falconbrandcraft.com',
+  email: 'connect@falconbrandcraft.com',
+  contactHref: 'https://mail.google.com/mail/?view=cm&fs=1&to=connect%40falconbrandcraft.com',
   motto: 'Fast. Fearless. Focused.',
   statement: 'Independent creative studio shaping distinctive brands with clarity, craft and purpose.',
 }
 
 // Social channels shown in the Contact section.
-// TODO: confirm the exact profile URLs and the WhatsApp number with the studio.
-// The handles below are assumed from the domain name; WhatsApp needs the number
-// in international format with digits only (for example '919876543210').
-const WHATSAPP_NUMBER = ''
+const WHATSAPP_NUMBER = '917975573421'
 
 export const SOCIALS = [
   { id: 'linkedin', label: 'LinkedIn', href: 'https://www.linkedin.com/company/falconbrandcraft' },
