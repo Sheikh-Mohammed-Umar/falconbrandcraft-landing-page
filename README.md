@@ -54,3 +54,5 @@ python scripts/extract_brand_assets.py path\to\brand-profile.pdf
 The asset extraction script requires Python and its dependencies (Poppler, Pillow, NumPy, and OpenCV). The existing assets are already included, so Python is not needed to install or run the site.
 
 For project decisions, status, and follow-up work, see [PROJECT_STATUS.md](./PROJECT_STATUS.md).
+
+The hero's 3D falcon (Three.js) is modelled in Blender: `scripts/blender/prepare_user_falcon.py` rigs the studio's falcon model and regenerates `public/models/falcon.glb`. See [FALCON_3D_PLAN.md](./FALCON_3D_PLAN.md) for the plan, status tracker and tunables.
