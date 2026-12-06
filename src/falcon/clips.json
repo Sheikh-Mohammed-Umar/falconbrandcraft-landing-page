@@ -1,0 +1,17 @@
+{
+  "fps": 24,
+  "clips": {
+    "Flap": {
+      "start": 1,
+      "frames": 24
+    },
+    "Hover": {
+      "start": 31,
+      "frames": 42
+    },
+    "Glide": {
+      "start": 81,
+      "frames": 72
+    }
+  }
+}
